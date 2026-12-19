@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="about">
+  <div id="site-nav"></div>
+  <main><div class="container">
+    <h1 class="page-title">About SkillSwap</h1>
+    <p class="page-sub">SkillSwap is a student-to-student learning community where people exchange knowledge without money. Create a profile, share what you can teach, discover what others can offer, and request a skill swap that benefits both sides.</p>
+    <div class="cols">
+      <div class="card"><h3>The problem</h3><p>Many students want to learn practical skills but cannot afford paid courses, while others have skills they could share. SkillSwap lets students teach each other for free.</p></div>
+      <div class="card"><h3>How matching works</h3><p>For each pair, we check whether they offer what you want and you offer what they want. Two-way swaps score 100, one-way scores 50, and a similar level adds a bonus.</p></div>
+    </div>
+    <h2 style="margin-top:34px">Objectives</h2>
+    <ul class="clean">
+      <li>Build a simple platform where students swap skills without money.</li>
+      <li>Let students create profiles with skills they teach and want to learn.</li>
+      <li>Match students with complementary skills and recommend partners.</li>
+      <li>Manage sending, accepting and rejecting swap requests.</li>
+      <li>Encourage collaboration and knowledge sharing among students.</li>
+    </ul>
+    <h2 style="margin-top:34px">Built with</h2>
+    <div class="chips"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">LocalStorage</span></div>
+    <p class="meta" style="margin-top:10px">Limitations: data is saved only in this browser, and all students are fictional samples. A future version can add accounts, a shared database, messaging and AI recommendations.</p>
+    <h2 style="margin-top:34px">Our team</h2>
+    <div class="grid team" id="team"></div>
+  </div></main>
+  <script src="js/storage.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.getElementById("team").innerHTML=[["Muhammad Khalil Ur Rehman","F26607225"],["Maaz Ahmed","F26607222",true],["Umme Hani","F26607211"],["Ayesha Abbas","F26607224"],["Aqsa Mussaddaq","F26607202"],["Amber Ijaz","F26607246"],].map(function(m){return "<div class=\"card\">"+avatar(m[0],52)+"<div><b"+(m[2]||m[3]?" style=\"color:var(--amber)\"":"")+">"+m[0]+"</b>"+(m[2]?" <span title=\"Team leader\" aria-label=\"Team leader\" role=\"img\" style=\"color:var(--amber)\">&#9733;</span>":"")+(m[1]?"<div class=\"meta\">"+m[1]+"</div>":"")+"</div></div>";}).join("");</script>
+</body>
+</html>

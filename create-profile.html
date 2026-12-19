@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Profile | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="create-profile">
+  <div id="site-nav"></div>
+  <main><div class="container" style="max-width:760px">
+    <h1 class="page-title">Create your profile</h1>
+    <p class="page-sub">Tell us what you can teach and what you want to learn. We handle the matching.</p>
+    <div class="card">
+      <div class="row">
+        <div><label for="name">Full name</label><input id="name" placeholder="e.g. Sara Malik"></div>
+        <div><label for="dept">Department</label><input id="dept" placeholder="e.g. Artificial Intelligence"></div>
+      </div>
+      <label for="lvl">Your experience level</label>
+      <select id="lvl"><option>Basic</option><option selected>Intermediate</option><option>Advanced</option></select>
+      <label>Skills you can teach</label><div class="chips" id="offered"></div>
+      <label>Skills you want to learn</label><div class="chips" id="wanted"></div>
+      <p id="err" class="meta" style="color:var(--bad);margin-top:12px" role="alert"></p>
+      <button class="btn accent" id="save" style="margin-top:12px">Save profile</button>
+    </div>
+  </div></main>
+  <script src="js/storage.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/create-profile.js"></script>
+</body>
+</html>

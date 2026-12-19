@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillSwap | Learn a skill by teaching one</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="index">
+  <div id="site-nav"></div>
+  <header class="hero"><div class="container hero-grid">
+    <div>
+      <h1>Teach what you know.<br>Learn what you want.</h1>
+      <p>Smart SkillSwap matches university students who can teach each other. No fees, just a fair swap of skills.</p>
+      <a class="btn accent" href="create-profile.html">Create your profile</a>
+      <a class="btn alt" href="explore.html">Explore skills</a>
+    </div>
+    <div class="swap" aria-label="Example of a skill swap">
+      <div class="side"><span data-avatar="Ali Raza"></span><div><b>Ali Raza</b><div class="meta">Teaches Python</div></div></div>
+      <div class="arrow">&#8645;</div>
+      <div class="side"><span data-avatar="Ahmed Khan"></span><div><b>Ahmed Khan</b><div class="meta">Teaches Graphic Designing</div></div></div>
+      <div class="done">Two-way match: 100%</div>
+    </div>
+  </div></header>
+  <div class="container"><div class="stats" id="stats"></div></div>
+  <section class="section"><div class="container">
+    <h2>Browse by category</h2><p class="page-sub">Pick a field and see who teaches it.</p>
+    <div class="chips" id="cats"></div>
+  </div></section>
+  <section class="section alt"><div class="container">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>Add your skills</h3><p>List what you can teach and what you want to learn.</p></div>
+      <div class="card"><h3>Get matched</h3><p>We compare skills both ways and score every possible partner.</p></div>
+      <div class="card"><h3>Send a request</h3><p>Ask your match to swap. They accept or reject, and you track it on your dashboard.</p></div>
+    </div>
+  </div></section>
+  <section class="section"><div class="container">
+    <h2>Students looking to swap</h2><div class="grid" id="featured"></div>
+    <p style="margin-top:22px"><a class="btn" href="explore.html">See all students</a></p>
+  </div></section>
+  <script src="js/storage.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
